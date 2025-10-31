@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ExtensionManifest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ExtensionBundleId="simplePremiereOrganizer" ExtensionBundleVersion="0.1.6" Version="6.0">
+    <ExtensionList>
+        <Extension Id="simplePremiereOrganizer" Version="0.1.6"/>
+    </ExtensionList>
+    <ExecutionEnvironment>
+        <HostList>
+            <Host Name="ILST" Version="22.0"/>
+            <Host Name="PHSP" Version="19.0"/>
+            <Host Name="PHXS" Version="19.0"/>
+            <Host Name="AEFT" Version="15.0"/>
+            <Host Name="PPRO" Version="13.0"/>
+        </HostList>
+        <LocaleList>
+            <Locale Code="All"/>
+        </LocaleList>
+        <RequiredRuntimeList>
+            <RequiredRuntime Name="CSXS" Version="6.0"/>
+        </RequiredRuntimeList>
+    </ExecutionEnvironment>
+    <DispatchInfoList>
+        <Extension Id="simplePremiereOrganizer">
+            <DispatchInfo>
+                <Resources>
+                    <MainPath>./index.html</MainPath>
+                    <ScriptPath>./jsx/hostscript.jsx</ScriptPath>
+                </Resources>
+                <Lifecycle>
+                    <AutoVisible>true</AutoVisible>
+                </Lifecycle>
+                <UI>
+                    <Type>Panel</Type>
+                    <Menu>ORGANIZATOR T-1000</Menu>
+                    <Geometry>
+                        <Size>
+                            <Height>308</Height>
+                            <Width>180</Width>
+                        </Size>
+                    </Geometry>
+                    <Icons>
+                        <Icon Type="Normal">./icons/spfa.png</Icon>
+                        <Icon Type="RollOver">./icons/spfa_dk.png</Icon>
+                    </Icons>
+                </UI>
+            </DispatchInfo>
+        </Extension>
+    </DispatchInfoList>
+</ExtensionManifest>
